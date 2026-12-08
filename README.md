@@ -1,4 +1,4 @@
-# Flood Risk Predictor (Streamlit)
+# FLOOD RISK PREDICTION MODEL 
 
 Predicts flood risk from rain, temperature, pressure and wind speed using Random Forest or Logistic Regression.
 Models are trained automatically at startup from `flood_dataset.csv` (about a second), so there is no pickle file to keep in sync.
