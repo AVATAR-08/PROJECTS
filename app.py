@@ -1,4 +1,4 @@
-'''
+
 """
 Flood Risk Prediction - Streamlit app
 Models: Random Forest and Logistic Regression (trained on startup from flood_dataset.csv)
@@ -472,6 +472,7 @@ models mainly learn that rule and near-perfect scores are expected. Predictions 
 purposes and must not be used for real emergency decisions.
         """
     )
+    
 '''
 
 import streamlit as st
@@ -1711,3 +1712,4 @@ st.markdown("""
     <p>Educational project - Not an official flood warning system.</p>
 </div>
 """, unsafe_allow_html=True)
+'''
