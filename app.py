@@ -473,7 +473,7 @@ purposes and must not be used for real emergency decisions.
         """
     )
 '''
-python -m pip install plotly
+
 import streamlit as st
 import pandas as pd
 import numpy as np
